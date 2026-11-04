@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Practica 22 / Tabla anidada</title>
+</head>
+<body>
+    <table border="2" cellpading="10" width="600">
+        <tr>
+            <td><strong>Isla de Tenerife:</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <table border="4" cellpadding="8" width="100%">
+                    <tr>
+                        <td align="center" width="40%">
+                            <img src="mapa_tenerife.jpg" alt="Mapa de Tenerife" width="180" border="0">
+                        </td>
+                            <td>
+                                <p><strong>Municipio que imparten ciclos de informatica:</strong></p>
+                                    <ul>
+                                        <li>La Laguna</li>
+                                        <li>Santa Cruz</li>
+                                        <li>Puerto de la Cruz</li>
+                                        <li>San Juan de la Rambla</li>
+                                        <li>Candelaria</li>
+                                        <li>Granadilla</li>
+                                        <li>Adeje</li>
+                                    </ul>
+                            </td>
+                    </tr>
+                 </table>
+            </td>
+        </tr>
+        <tr>
+            <td><strong>Fuente:</strong> <a href="http://www.gobiernodecanarias.org/istac/" target="_blank">ISTAC</a></td>
+        </tr>
+    </table>
+</body>
+</html>
