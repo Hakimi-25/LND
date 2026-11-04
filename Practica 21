@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Practica 21</title>
+</head>
+<body>
+    <table border="1" cellpadding="5">
+        <tr>
+            <td>A</td>
+            <td>B</td>
+            <td>C</td>
+        </tr>
+        <tr>
+            <td colspan="2">Celda 1</td>
+            <td rowspan="3">Celda 2</td>
+        </tr>
+        <tr>
+            <td>Celda 3</td>
+            <td>Celda 4</td>
+        </tr>
+        <tr>
+            <td>Celda 5</td>
+            <td>Celda 6</td>
+        </tr>
+    </table>
+</body>
+</html>
