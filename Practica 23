@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica 23 - Tabla</title>
+</head>
+<body>
+    <table border="1" cellpadding="5" width="100%">
+        <tr>
+            <td align="center" width="20%">
+                <img src="mapa_tenerife.jpg" alt="Mapa de Tenerife" width="100" border="0">
+            </td>
+            <td align="center" width="60%">
+                <h1>TENERIFE</h1>
+            </td>
+            <td align="center" width="20%">
+                <p> ©Lenguajes</p>
+                <p>de Marcas</p>
+                <p>y Sistemas</p>
+                <p>de Gestión</p>
+                <p>de</p>
+                <p>Información</p>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3" align="center">
+                <table border="1" cellpadding="2">
+                    <tr>
+                        <td>1</td>
+                        <td>2</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>2</td>
+                        <td>3</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
