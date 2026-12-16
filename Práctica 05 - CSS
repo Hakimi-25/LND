@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica 05</title>
+    <style>
+        * {color: green;}
+        p, h5 {color: blue;}
+        h5 {margin-left: 100px;}
+        h1 {word-spacing: 20px;}
+        p span {text-decoration: line-through;}
+    </style>
+</head>
+<body>
+    <h1>El ingenioso hidalgo Don Quijote de la Mancha</h1>
+    <h3>Capítulo IV</h3>
+    <h5>De lo que le sucedió a nuestro caballero cuando salió de la venta</h5>
+    
+    <p>La del alba sería cuando <span>Don Quijote</span> salió de la venta...</p>
+    <p>Con este pensamiento guió a <span>Rocinante</span> hacia su aldea...</p>
+    <p>...salían unas <span>voces</span> delicadas, como de persona que se quejaba...</p>
+
+    <h5>Gracias doy al cielo por la merced que me hace...</h5>
+</body>
+</html>
