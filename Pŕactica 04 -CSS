@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica 04</title>
+  <link rel="stylesheet" type="text/css" href="miestilo.css">
+</head>
+<body>
+  <h3>Información sobre el producto</h3>
+  <form>
+    <fieldset>
+      <legend>Datos básicos</legend>
+      <label for="nombre" style="color:green">Nombre</label><br>
+      <input type="text" id="nombre" style="background-color:lightgray; color:blue"><br><br>
+
+      <label for="desc" style="color:green">Descripción</label><br>
+      <textarea id="desc" rows="4" cols="40" style="background-color:lightgray; color:blue"></textarea><br><br>
+
+      <label for="foto">Foto</label>
+      <input type="file" id="foto"><br><br>
+
+      <input type="checkbox" id="contador">
+      <label for="contador">Añadir contador de visitas</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Datos económicos</legend>
+      <label for="precio">Precio</label>
+      <input type="text" id="precio" size="5" style="background-color:red; font-family:Arial; font-size:16px; font-weight:bold"> €
+
+      <label for="impuestos">Impuestos</label>
+      <select id="impuestos">
+        <option>4%</option>
+        <option>7%</option>
+        <option>16%</option>
+        <option>25%</option>
+      </select><br><br>
+
+      Promoción<br>
+      <input type="radio" name="promo" id="ninguno" checked>
+      <label for="ninguno">Ninguno</label><br>
+      <input type="radio" name="promo" id="transporte">
+      <label for="transporte">Transporte gratuito</label><br>
+      <input type="radio" name="promo" id="descuento">
+      <label for="descuento" style="border:5px dashed green">Descuento 5%</label>
+    </fieldset>
+  </form>
+</body>
+</html>
+
